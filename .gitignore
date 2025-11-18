@@ -1,0 +1,16 @@
+# Swift/Xcode
+.build/
+.swiftpm/
+*.xcodeproj
+*.xcworkspace
+
+# macOS
+.DS_Store
+
+# App Bundle
+*.app
+*.dSYM
+
+# User Data
+downloads/
+cookies.txt
